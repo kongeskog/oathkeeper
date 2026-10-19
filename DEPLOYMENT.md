@@ -3,12 +3,17 @@
 Deployed on 2026-10-19 to the existing Oathkeeper Vercel project, replacing its previous production app as requested.
 
 - Production: https://oathkeeper-sable.vercel.app
+- Deployed application source: `8440bc7`; pinned lawlib source: `9f6687c`.
 - Vercel status: `READY`, target `production`.
 - Saved project settings: Next.js, Node 24.x, `pnpm build`, and `pnpm install --frozen-lockfile`.
 
 Vercel rebuilt the application from the standalone website upload without sibling source repositories. The existing production hostname was reassigned successfully.
 
-All eight Playwright tests passed against the public production hostname, without authentication or bypass headers. These checks covered the landing page, documentation, explorer navigation/search, source and citation views, scenario expectations, downloads, 404 handling, mobile layouts, clipboard behavior, persisted themes, and automated accessibility scans. Production screenshots and reports were generated in the ignored test output directories.
+All nine Playwright tests passed against the public production hostname, without authentication or bypass headers. These checks covered the landing page, ten documentation pages, explorer navigation/search, source inventory and manifest, source and citation views, scenario expectations, downloads, 404 handling, mobile layouts, clipboard behavior, persisted themes, and automated accessibility scans. Production screenshots and reports were generated in the ignored test output directories.
+
+The updated site includes the 58-document OLRC source inventory and the bounded
+Rule 6(a) package. Imported text structure, executable coverage, tests and legal
+review remain separate. The review packet is pending; no legal approval is claimed.
 
 Future deployment from this checkout:
 
